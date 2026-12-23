@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+program/target/
+program/.anchor/
+program/node_modules/
+web/app.js
+web/app.css
+web/assets/
+**/__pycache__/
+*.pyc
+
+# Local keys, secrets & temporary Devnet state
+*.key
+*.pem
+.env
+.env.*
+.devnet-mints.json
+devnet-pool.json
+wallet.json
+id.json
+*keypair*.json
+*.buffer
+*.upgrade-buffer
+!evidence/*.json
