@@ -25,6 +25,7 @@ Liquidity Vault сводит это к одному вкладу в токене
 | Вячеслав Терехов | Учёт долей | `VaultState`, `UserCard`, расчёт долей в `u128`, вклад и вывод | [`deposit` и `withdraw` в lib.rs](program/programs/simple_vault/src/lib.rs#L45-L182) |
 | Владислав Ровнов | Raydium CLMM | Токены A и B, пул, диапазоны, обмен, комиссии, ребалансировка | [инструкции стратегии в lib.rs](program/programs/simple_vault/src/lib.rs#L183-L231), [create-pool.mjs](scripts/create-pool.mjs), [seed-liquidity.mjs](scripts/seed-liquidity.mjs) |
 | Руслан Казымов | Тестирование и безопасность | Сценарии отказа, проверка прав, ограничения и план развития | [проверки `Strategy` в lib.rs](program/programs/simple_vault/src/lib.rs#L480-L501), [vault.ts](program/tests/vault.ts), [verify.mjs](scripts/verify.mjs), [test_live.py](web/test_live.py) |
+| Арсен Рамазанов | Экономика и риски | Источник дохода, комиссии пула, непостоянная потеря. На Demo Day объясняет сложность позиции и риски | Код не закреплён, материал: [Ограничения](#ограничения) |
 
 Таблица показывает распределение зон ответственности команды на защите и код-ревью. Репозиторий ведёт и интегрирует Эмир Яппаров.
 
